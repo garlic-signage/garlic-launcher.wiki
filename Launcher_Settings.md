@@ -6,11 +6,11 @@ This option appears only on rooted Android devices.
 It sets a Back-Button in the left down corner of the screen.
 
 ### Why?
-Some manufacturers build rooted Android images (AOSP) on customer request, which have additional options in their settings. Amongst other things often there is an opportunity to disable the navigation bar totally in these Unfortunately every manufacturer provides his own API for that. So instead of supporting dozens of different manufacturers APIs for hide/show I decide to create a custom Back-Button which can be activated in the case it should be needed. For example when starting a second app, a browser, do some maintenance etc...
+Some manufacturers build rooted Android images (AOSP) on customer request, which have additional options in their settings. Amongst other things often there is an opportunity to disable the navigation bar totally in these Unfortunately every manufacturer provides his own API for that. So instead of supporting dozens of different manufacturers' APIs for hide/show I decide to create a custom Back-Button which can be activated in the case it should be needed. For example when starting a second app, a browser, do some maintenance etc...
 
 Personally I prefer to use regularly supported features like the so-called "immersive mode", but there are customers which do not want a visible navigation bar in their kiosk systems under any circumstances. So there is a back button overlay possible.
 
-## Service Password:
+## Service Password
 This activates the "strict mode" with a password.
 
 ### What is the Strict Kiosk Mode?
@@ -22,7 +22,7 @@ The password for activating the "Service-Mode" must be set personally and is not
 
 Do not forget the password otherwise you had to do a factory reset. ￼
 
-## No Player start delay after booting:
+## No Player start delay after booting
 Normally the digital signage player starts delayed (look below). This is for maintenance reasons.
 Activating this option makes the player starts immediately. But only the first time after a boot sequence.
 
