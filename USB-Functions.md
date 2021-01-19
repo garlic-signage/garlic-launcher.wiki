@@ -11,8 +11,9 @@ Currently, are the following functionalities possible via USB
 
 ## Device Configuration
 
-You can configure the WiFi-Settings, the global volume and the Content-Url with a config.xml
-Place a file named config.xml in the root-directory of a USB stick and insert it into you Android device.
+You can configure the WiFi-Settings, the global volume and the Content-Url with a config.xml.
+
+You had to place a file named config.xml in the root-directory of a USB stick and insert it into you Android device.
 
 ### Create config.xml manually
 The config.xml should look like this:
@@ -39,6 +40,15 @@ Place the SMIL-Index file as index.smil in the root directory and the content re
 You can use sub-directories to organize your media files.
 
 When you insert the USB drive no files were copied into the player. They will be played from the inserted storage directly.
+
+## Install Player Updates
+
+Download the latest garlic-player version from [here](https://garlic-player.com).
+
+Copy the file to root directory of your USB storage and name it garlic-player.apk.
+
+After installation the player will reboot. Remove the USB storage while booting. Otherwise it will install again. 
+
 
 
 
