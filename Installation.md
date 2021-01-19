@@ -42,3 +42,13 @@ You can register for free. A video tutorial which describes this process can be 
 ## Automatic Installation of a Digital Signage Media Player
  
 Garlic-Launcher will start to download the latest [Garlic-Player](https://github.com/sagiadinos/garlic-player) automatically after it is set as Device owner and has access to a network.
+
+The Link to the player
+https://garlic-player.com/downloads/ci-builds/latest_android_player.apk
+
+is hard coded in the launcher,
+https://github.com/sagiadinos/garlic-launcher/blob/master/src/main/java/com/sagiadinos/garlic/launcher/helper/PlayerDownloader.java#L43
+
+This kind of download happens only one time! Namely, when the launcher is installed and no player were detected.
+Automatic updates are not recommended in a productive Digital Signage environment.
+Updating the player is possible via USB or CMS.
