@@ -37,5 +37,7 @@ Activating this option makes the player starts immediately. But only the first t
 
 When you close the player with Ctrl-Q or touching/clicking 10 times on screen you will come to the launcher. Now the normal delay counts down.
  
-Start Delay for Player in s:
-This value set the delay until the player starts. Standard is 15s, but you can decrease it to 5s. 5s is minimum otherwise you had a good chance to lock yourself out.
+## Start Delay for Player in s:
+This value set the delay until the player starts. Standard is 15s, but you can decrease it to 5s.
+
+5s is minimum otherwise you had a good chance to lock yourself out.
