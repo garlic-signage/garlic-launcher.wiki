@@ -14,9 +14,9 @@ Currently, are the following functionalities possible via USB
 You can configure the WiFi-Settings, the global volume and the Content-Url with a config.xml
 Place a file named config.xml in the root-directory of a USB stick and insert it into you Android device.
 
+### Create config.xml manually
 The config.xml should look like this:
-``
-<source lang="xml">
+```
 <configuration>
 	<userPref>
 		<prop name="net.wifi.enabled" value="true"/>
@@ -26,8 +26,12 @@ The config.xml should look like this:
 		<prop name="content.serverUrl" value="YOUR_PATH_OR_URI_TO_SMIL_INDEX"/>
 	</userPref>
 </configuration>
-</source>
-``
+```
+
+### Online at SmilControl
+The SmilControl-CMS provides a tool which creates the config.xml for you on
+https://admin.smil-control.com/index.php?site=smil_player_usb
+
 ## Assign Local Content and a SMIL-Index File
 
 It is possible to load content via USB storage.
