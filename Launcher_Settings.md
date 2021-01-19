@@ -22,6 +22,15 @@ The password for activating the "Service-Mode" must be set personally and is not
 
 Do not forget the password otherwise you had to do a factory reset. ￼
 
+## Content-Url
+Here you can set the path where the player should look for a SMIL-file.
+
+This can be a web-path to a CMS like http://indexes.smil-control.com
+
+or direct to a SMIL-Index like https://garlic-player.com/garlic-test/index.smil
+
+or to a local directory /home/user/index.smil
+
 ## No Player start delay after booting
 Normally the digital signage player starts delayed (look below). This is for maintenance reasons.
 Activating this option makes the player starts immediately. But only the first time after a boot sequence.
