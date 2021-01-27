@@ -10,7 +10,7 @@ For example: You could do a factory reset first, but although I assume that you 
 
 **Don't do this on a productive device, tablets or smartphone! A factory reset will delete all your data!**
 
-If you want to proceed activate the "Developer options". pk"`
+If you want to proceed activate the "Developer options". 
 
 ## Download
 You can download the latest signed build from our CI [here](https://garlic-player.com/downloads/ci-builds/latest_android_launcher.apk)
@@ -18,7 +18,7 @@ You can download the latest signed build from our CI [here](https://garlic-playe
 ## Installation 
 
 On your host pc/mac enter:
-`adb install "/YOUR_PATH_TO_APK/latest_android_launcher.a
+`adb install "/YOUR_PATH_TO_APK/latest_android_launcher.apk"
 
 ## Set as Device Owner
 
