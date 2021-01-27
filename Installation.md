@@ -22,7 +22,7 @@ On your host pc/mac enter:
 
 ## Set as Device Owner
 
-The Device Owner Mode normally enables companies to provision their devices e.g. for their employers. This way the organization can control their device. Only one software can be set in this mode.
+The device owner mode normally enables companies to provision their devices e.g. for their employers. This way the organization can control their device. Only one software can be set in this mode.
  
 Setting garlic-launcher as device owner makes all the little magic things possible we need for a serious Digital Signage Media Player:
 like remote maintenance, configuration, updates, reboots, setting... etc.
@@ -30,11 +30,11 @@ All this is possible even if the device is not rooted!
 
 ### On a Rooted Device
 
-Garlic-launcher is able to detect a rooted device. In this case the app can set the Device Owner mode by itself.
+Garlic-launcher is able to detect a rooted device. In this case the app can set the device owner mode by itself.
 
 ### Manually via Android Debug Bridge
 
-If the device is not rooted, you can set the Device Owner with the following adb command:
+If the device is not rooted, you can set the device owner with the following adb command:
 
 `adb shell dpm set-device-owner com.sagiadinos.garlic.launcher/.receiver.AdminReceiver`
 
@@ -46,7 +46,7 @@ You can register for free. A video tutorial which describes this process can be 
 
 ## Automatic Installation of a Digital Signage Media Player
  
-Garlic-Launcher will start to download the latest [Garlic-Player](https://github.com/sagiadinos/garlic-player) automatically after it is set as Device owner and has access to a network.
+Garlic-Launcher will start to download the latest [Garlic-Player](https://github.com/sagiadinos/garlic-player) automatically after it is set as device owner and has access to a network.
 
 The Link to the player
 https://garlic-player.com/downloads/ci-builds/latest_android_player.apk
