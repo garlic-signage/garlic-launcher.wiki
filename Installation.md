@@ -2,27 +2,29 @@
 
 ## Preparations
 
-You need unprovisioned Android Hardware. This means a device which has not configured a play store account.
+You need a fully functional Android. Android TV or this crippled FireOS from Amazon have no provisioning mode. They are not able to set a device owner app. Garlic-launcher will not work on this operating systems.
 
-You need a fully functional Android.
-Android TV or this crippled FireOS from Amazon will not work. Both systems have no provisioning mode and are not able to set a device owner app.
+You need also unprovisioned Android device. This means an installation which has not configured a play store account.
 
 For example: You could do a factory reset first, but although I assume that you know what you are doing:
 
-**Don't do this on a productive device, tablets or smartphone, cause a factory reset will delete all your data!**
+**Don't do this on a productive device, tablets or smartphone! A factory reset will delete all your data!**
 
-Activate the "Developer options" then enter:
-
-`adb install "/YOUR_PATH_TO_APK/latest_android.apk"`
+If you want to proceed activate the "Developer options". pk"`
 
 ## Download
 You can download the latest signed build from our CI [here](https://garlic-player.com/downloads/ci-builds/latest_android_launcher.apk)
+
+## Installation 
+
+On your host pc/mac enter:
+`adb install "/YOUR_PATH_TO_APK/latest_android_launcher.a
 
 ## Set as Device Owner
 
 The Device Owner Mode normally enables companies to provision their devices e.g. for their employers. This way the organization can control their device. Only one software can be set in this mode.
  
-Setting garlic-launcher as Device Owner makes all the little magic things possible we need for a serious Digital Signage Media Player:
+Setting garlic-launcher as device owner makes all the little magic things possible we need for a serious Digital Signage Media Player:
 like remote maintenance, configuration, updates, reboots, setting... etc.
 All this is possible even if the device is not rooted!
 
@@ -54,4 +56,5 @@ https://github.com/sagiadinos/garlic-launcher/blob/master/src/main/java/com/sagi
 
 This kind of download happens only one time! Namely, when the launcher is installed and no player were detected.
 Automatic updates are not recommended in a productive Digital Signage environment.
+
 Updating the player is possible via USB or CMS.
