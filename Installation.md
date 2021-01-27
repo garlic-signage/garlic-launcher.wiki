@@ -4,6 +4,9 @@
 
 You need unprovisioned Android Hardware. This means a device which has not configured a play store account.
 
+You need a fully functional Android.
+Android TV or this crippled FireOS from Amazon will not work. Both systems have no provisioning mode and are not able to set a device owner app.
+
 For example: You could do a factory reset first, but although I assume that you know what you are doing:
 
 **Don't do this on a productive device, tablets or smartphone, cause a factory reset will delete all your data!**
